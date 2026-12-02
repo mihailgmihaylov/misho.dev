@@ -1,0 +1,19 @@
+{
+  "name": "misho.dev",
+  "private": true,
+  "description": "Lint and check tooling for the misho.dev static site",
+  "scripts": {
+    "lint": "npm run lint:html && npm run lint:css && npm run lint:js",
+    "lint:html": "html-validate index.html",
+    "lint:css": "stylelint \"css/style.css\"",
+    "lint:js": "eslint js/main.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.16.0",
+    "globals": "17.15.0",
+    "html-validate": "11.24.0",
+    "stylelint": "17.16.0",
+    "stylelint-config-recommended": "18.0.0"
+  }
+}

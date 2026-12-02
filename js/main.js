@@ -60,13 +60,10 @@
 
 	// Animations
 	var contentWayPoint = function() {
-		var i = 0;
 		$('.animate-box').waypoint( function( direction ) {
 
 			if( direction === 'down' && !$(this.element).hasClass('animated') ) {
 				
-				i++;
-
 				$(this.element).addClass('item-animate');
 				setTimeout(function(){
 

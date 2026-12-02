@@ -14,3 +14,19 @@ Preview locally:
 ```bash
 python3 -m http.server 8000
 ```
+
+## Checks
+
+Every pull request runs the **Checks** workflow (`.github/workflows/checks.yml`):
+
+- `npm run lint` – [html-validate](https://html-validate.org) (incl. accessibility rules), [Stylelint](https://stylelint.io) and [ESLint](https://eslint.org) on the site's own files
+- `npm audit` on the lint tooling
+- [lychee](https://lychee.cli.rs) – broken local assets and external links (also weekly)
+
+Run the linters locally:
+
+```bash
+npm ci && npm run lint
+```
+
+`master` is protected: changes land only through a pull request with passing checks.

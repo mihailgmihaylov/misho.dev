@@ -1,0 +1,9 @@
+# Sites that block automated checkers; links are still valid
+exclude = [
+  "^https://(www\\.)?linkedin\\.com",
+  "^https://(www\\.)?instagram\\.com",
+  "^https://(www\\.)?facebook\\.com",
+  "^https://(www\\.)?x\\.com",
+  "^https://fonts\\.(googleapis|gstatic)\\.com",
+]
+exclude_path = ["node_modules"]
