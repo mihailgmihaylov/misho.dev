@@ -1,30 +1,31 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 	<head>
 	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>Mihail Mihaylov</title>
+	<title>Mihail Mihaylov – DevOps / SRE Engineer</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="" />
-	<meta name="keywords" content="" />
-	<meta name="author" content="" />
+	<meta name="description" content="Mihail (Misho) Mihaylov – DevOps/SRE engineer from Bulgaria. Kubernetes and Prometheus enthusiast, CNCF and OpenFest speaker." />
+	<meta name="author" content="Mihail Mihaylov" />
+	<link rel="canonical" href="https://misho.dev/" />
 
-  <!-- Facebook and Twitter integration -->
-	<meta property="og:title" content=""/>
-	<meta property="og:image" content=""/>
-	<meta property="og:url" content=""/>
-	<meta property="og:site_name" content=""/>
-	<meta property="og:description" content=""/>
-	<meta name="twitter:title" content="" />
-	<meta name="twitter:image" content="" />
-	<meta name="twitter:url" content="" />
-	<meta name="twitter:card" content="" />
+	<!-- Open Graph / Twitter -->
+	<meta property="og:type" content="website"/>
+	<meta property="og:title" content="Mihail Mihaylov – DevOps / SRE Engineer"/>
+	<meta property="og:description" content="Kubernetes and Prometheus enthusiast, CNCF and OpenFest speaker. 100% automation, 0% hesitation."/>
+	<meta property="og:image" content="https://misho.dev/images/about.jpg"/>
+	<meta property="og:url" content="https://misho.dev/"/>
+	<meta property="og:site_name" content="Mihail Mihaylov"/>
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:site" content="@mihailgmihaylov" />
+	<meta name="twitter:title" content="Mihail Mihaylov – DevOps / SRE Engineer" />
+	<meta name="twitter:description" content="Kubernetes and Prometheus enthusiast, CNCF and OpenFest speaker." />
+	<meta name="twitter:image" content="https://misho.dev/images/about.jpg" />
 
-	<!-- Place favicon.ico and apple-touch-icon.png in the root directory -->
-	<link rel="shortcut icon" href="favicon.ico">
+	<link rel="icon" href="images/icons/favicon.ico">
 
-	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
-	<link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700" rel="stylesheet">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700|Playfair+Display:400,400i,700&display=swap" rel="stylesheet">
 
 	<!-- Animate.css -->
 	<link rel="stylesheet" href="css/animate.css">
@@ -34,59 +35,48 @@
 	<link rel="stylesheet" href="css/bootstrap.css">
 	<!-- Flexslider  -->
 	<link rel="stylesheet" href="css/flexslider.css">
-	<!-- Flaticons  -->
-	<link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
-	<!-- Owl Carousel -->
-	<link rel="stylesheet" href="css/owl.carousel.min.css">
-	<link rel="stylesheet" href="css/owl.theme.default.min.css">
 	<!-- Theme style  -->
 	<link rel="stylesheet" href="css/style.css">
 
-	<!-- Modernizr JS -->
-	<script src="js/modernizr-2.6.2.min.js"></script>
-	<!-- FOR IE9 below -->
-	<!--[if lt IE 9]>
-	<script src="js/respond.min.js"></script>
-	<![endif]-->
+	<!-- Marks JS as available so content can fade in; without JS everything stays visible -->
+	<script>document.documentElement.className += ' js';</script>
 
 	</head>
 	<body>
 	<div id="colorlib-page">
 		<div class="container-wrap">
-		<a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"><i></i></a>
+		<a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar" aria-label="Toggle navigation"><i></i></a>
 		<aside id="colorlib-aside" role="complementary" class="border js-fullheight">
 			<div class="text-center">
-				<div class="author-img" style="background-image: url(images/about.jpg);"></div>
-				<h1 id="colorlib-logo"><a href="index.html">Mihail Mihaylov</a></h1>
-				<span class="position"><a href="#">DevOps engineer</a> in Bulgaria</span>
+				<div class="author-img" role="img" aria-label="Photo of Mihail Mihaylov" style="background-image: url(images/about.jpg);"></div>
+				<p id="colorlib-logo"><a href="/">Mihail Mihaylov</a></p>
+				<span class="position"><span class="text-primary">DevOps / SRE engineer</span> in Bulgaria</span>
 			</div>
 			<nav id="colorlib-main-menu" role="navigation" class="navbar">
 				<div id="navbar" class="collapse">
 					<ul>
-						<li class="active"><a href="#" data-nav-section="home">Home</a></li>
-						<li><a href="#" data-nav-section="about">About</a></li>
-						<li><a href="#" data-nav-section="services">Services</a></li>
-						<li><a href="#" data-nav-section="skills">Skills</a></li>
-						<li><a href="#" data-nav-section="education">Education</a></li>
-						<li><a href="#" data-nav-section="experience">Experience</a></li>
-            <!--
-						<li><a href="#" data-nav-section="work">Work</a></li>
-            -->
-						<li><a href="#" data-nav-section="blog">Vlog</a></li>
-						<li><a href="#" data-nav-section="contact">Contact</a></li>
+						<li class="active"><a href="#home" data-nav-section="home">Home</a></li>
+						<li><a href="#about" data-nav-section="about">About</a></li>
+						<li><a href="#services" data-nav-section="services">Services</a></li>
+						<li><a href="#skills" data-nav-section="skills">Skills</a></li>
+						<li><a href="#education" data-nav-section="education">Education</a></li>
+						<li><a href="#experience" data-nav-section="experience">Experience</a></li>
+						<li><a href="#blog" data-nav-section="blog">Vlog</a></li>
+						<li><a href="#contact" data-nav-section="contact">Contact</a></li>
 					</ul>
 				</div>
 			</nav>
 
 			<div class="colorlib-footer">
-				<p><small>&copy; <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --> </span></small></p>
+				<p><small>&copy; <script>document.write(new Date().getFullYear());</script> Mihail Mihaylov. All rights reserved<br>
+<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+Template made with <i class="icon-heart" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank" rel="noopener">Colorlib</a>
+<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></small></p>
 				<ul>
-					<li><a href="https://www.facebook.com/misho.mihayloff"><i class="icon-facebook2"></i></a></li>
-					<li><a href="https://twitter.com/mihailgmihaylov"><i class="icon-twitter2"></i></a></li>
-					<li><a href="https://www.instagram.com/misho.mihayloff/"><i class="icon-instagram"></i></a></li>
-					<li><a href="https://www.linkedin.com/in/mihail-mihaylov-50718852/"><i class="icon-linkedin2"></i></a></li>
+					<li><a href="https://www.facebook.com/misho.mihayloff" target="_blank" rel="noopener" aria-label="Facebook"><i class="icon-facebook2" aria-hidden="true"></i></a></li>
+					<li><a href="https://x.com/mihailgmihaylov" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="icon-twitter2" aria-hidden="true"></i></a></li>
+					<li><a href="https://www.instagram.com/misho.mihayloff/" target="_blank" rel="noopener" aria-label="Instagram"><i class="icon-instagram" aria-hidden="true"></i></a></li>
+					<li><a href="https://www.linkedin.com/in/mihail-mihaylov-50718852/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="icon-linkedin2" aria-hidden="true"></i></a></li>
 				</ul>
 			</div>
 
@@ -94,6 +84,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 
 		<div id="colorlib-main">
 			<section id="colorlib-hero" class="js-fullheight" data-section="home">
+				<span id="home"></span>
 				<div class="flexslider js-fullheight">
 					<ul class="slides">
 				   	<li style="background-image: url(images/img_bg_1.jpg);">
@@ -103,9 +94,9 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 					   			<div class="col-md-6 col-md-offset-3 col-md-pull-3 col-sm-12 col-xs-12 js-fullheight slider-text">
 					   				<div class="slider-text-inner js-fullheight">
 					   					<div class="desc">
-						   					<h1 style="color:white">Hi! <br>I'm Misho</h1>
-											<h2 style="color:white">A tech geek. A CNCF and OpenFest lecturer. A critical thinker. It's been said that I can solve everything with PromQL!</h2>
-												<p><a href="files/MihailMihaylov.pdf" class="btn btn-primary btn-learn">Download CV <i class="icon-download4"></i></a></p>
+						   					<h1 class="slide-title">Hi! <br>I'm Misho</h1>
+											<p class="slide-sub">A tech geek. A CNCF and OpenFest speaker. A critical thinker. It's been said that I can solve everything with PromQL!</p>
+												<p><a href="files/MihailMihaylov.pdf" class="btn btn-primary btn-learn">Download CV <i class="icon-download4" aria-hidden="true"></i></a></p>
 											</div>
 					   				</div>
 					   			</div>
@@ -119,9 +110,9 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 					   			<div class="col-md-6 col-md-offset-3 col-md-pull-3 col-sm-12 col-xs-12 js-fullheight slider-text">
 					   				<div class="slider-text-inner">
 					   					<div class="desc">
-						   					<h1>I am <br>a DevOps engineer</h1>
-						   					<h2 style="color:white">100% automation 0% hesitation. <a href="https://kubernetes.io/" target="_blank">Kubernetes</a> and <a href="https://prometheus.io/" target="_blank" style="color:red">Prometheus</a> enthusiast. All things <a href="https://cncf.io/" target="_blank" style="color:green">CNCF</a>!</h2>
-												<p><a href="#services" class="btn btn-primary btn-learn">View Portfolio <i class="icon-briefcase3"></i></a></p>
+						   					<h2 class="slide-title">I am <br>a DevOps engineer</h2>
+						   					<p class="slide-sub">100% automation 0% hesitation. <a href="https://kubernetes.io/" target="_blank" rel="noopener">Kubernetes</a> and <a href="https://prometheus.io/" target="_blank" rel="noopener">Prometheus</a> enthusiast. All things <a href="https://cncf.io/" target="_blank" rel="noopener">CNCF</a>!</p>
+												<p><a href="#services" class="btn btn-primary btn-learn">What I do <i class="icon-briefcase3" aria-hidden="true"></i></a></p>
 											</div>
 					   				</div>
 					   			</div>
@@ -135,9 +126,9 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 					   			<div class="col-md-6 col-md-offset-3 col-md-pull-3 col-sm-12 col-xs-12 js-fullheight slider-text">
 					   				<div class="slider-text-inner">
 					   					<div class="desc">
-						   					<h1>I am a wannabe <a href="https://dailystoic.com/what-is-stoicism-a-definition-3-stoic-exercises-to-get-you-started/" target="_blank" style="color:green">stoic</a>.</h1>
-						   					<h2 style="color:black">A love and desire of wisdom.<br> Do less but do it the right way.<br> Do the just thing.<br> And have the courage to follow your morals!</h2>
-												<p><a href="https://www.youtube.com/channel/UC-mdJTpGmyMJ71sKzPZz2AQ" class="btn btn-primary btn-learn">View Vlog</a></p>
+						   					<h2 class="slide-title">I am a wannabe <a href="https://dailystoic.com/what-is-stoicism-a-definition-3-stoic-exercises-to-get-you-started/" target="_blank" rel="noopener">stoic</a>.</h2>
+						   					<p class="slide-sub">A love and desire of wisdom.<br> Do less but do it the right way.<br> Do the just thing.<br> And have the courage to follow your morals!</p>
+												<p><a href="https://www.youtube.com/channel/UC-mdJTpGmyMJ71sKzPZz2AQ" target="_blank" rel="noopener" class="btn btn-primary btn-learn">View Vlog</a></p>
 											</div>
 					   				</div>
 					   			</div>
@@ -148,28 +139,28 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 			  	</div>
 			</section>
 
-			<section class="colorlib-about" data-section="about">
+			<section class="colorlib-about" data-section="about" id="about">
 				<div class="colorlib-narrow-content">
 					<div class="row">
 						<div class="col-md-12">
 							<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
 								<div class="col-md-12">
 									<div class="about-desc">
-										<span class="heading-meta">About Us</span>
+										<span class="heading-meta">About Me</span>
 										<h2 class="colorlib-heading">Who Am I?</h2>
 										<p><strong>Hi I'm Mihail Mihaylov</strong>
 
                     </p>
 										<p> An adventure lover, a thrill-seeker, with a cheerful attitude and an open-minded approach to the world.
-                      <img src="images/me-in-vienna.jpg" class="img-responsive" alt="">
+                      <img src="images/me-in-vienna.jpg" class="img-responsive" alt="Mihail in Vienna" loading="lazy" width="788" height="787">
                     </p>
 										<p>I have a passion for skiing. Being on top of a mountain, the white void in front of me,
                       the sun above me, friends on my side, and without a care in the world... is maybe one of
                       the few truly spectacular moments that give meaning to life.
-                      <img src="images/me-ski.jpg" class="img-responsive" alt="Sölden Tirol Austria">
+                      <img src="images/me-ski.jpg" class="img-responsive" alt="Mihail skiing in Sölden, Tirol, Austria" loading="lazy" width="2048" height="1365">
                     </p>
-										<p> I play StarCraft2 and watch eSports (CS:GO and SC2). Go HeRoMaRinE! Also, check out <a href="https://www.youtube.com/channel/UC-mdJTpGmyMJ71sKzPZz2AQ">my YouTube channel</a> with SC2 games in the Diamond league.
-                      <img src="images/SC2-cast.png" class="img-responsive" alt="SC2 stream">
+										<p> I play StarCraft2 and watch eSports (CS:GO and SC2). Go HeRoMaRinE! Also, check out <a href="https://www.youtube.com/channel/UC-mdJTpGmyMJ71sKzPZz2AQ" target="_blank" rel="noopener">my YouTube channel</a> with SC2 games in the Diamond league.
+                      <img src="images/SC2-cast.jpg" class="img-responsive" alt="StarCraft 2 stream" loading="lazy" width="1400" height="869">
                     </p>
 									</div>
 								</div>
@@ -183,8 +174,8 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 								</div>
 								<div class="col-md-3 animate-box" data-animate-effect="fadeInRight">
 									<div class="services color-2">
-										<span class="icon2"><i class="icon-globe-outline"></i></span>
-										<h3>A citizen of the world. The moment we start thinking as one and not as citizens of a one country will be the moment we conquer our differences.</h3>
+										<span class="icon2"><i class="icon-globe-outline" aria-hidden="true"></i></span>
+										<h3>A citizen of the world. The moment we start thinking as one and not as citizens of one country will be the moment we conquer our differences.</h3>
 									</div>
 								</div>
 								<div class="col-md-3 animate-box" data-animate-effect="fadeInTop">
@@ -217,7 +208,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 					<div class="row">
 						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
 							<span class="heading-meta">What I do?</span>
-							<h2 class="colorlib-heading">Here are some of the expertise I have and cherish the most</h2>
+							<h2 class="colorlib-heading">Here is the expertise I have and cherish the most</h2>
 						</div>
 					</div>
 					<div class="row row-pt-md">
@@ -239,7 +230,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 								</span>
 								<div class="desc">
 									<h3>Smart and hard work</h3>
-									<p>"Give me 6 hours to chop down a tree and I'll spend the first 4 sharpening my axe." - Abe Lincoln</br>I am eager to be in that place where the system and I work as one with a flow.</p>
+									<p>"Give me 6 hours to chop down a tree and I'll spend the first 4 sharpening my axe." - Abe Lincoln<br>I am eager to be in that place where the system and I work as one with a flow.</p>
 								</div>
 							</div>
 						</div>
@@ -250,7 +241,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 								</span>
 								<div class="desc">
 									<h3>Development</h3>
-									<p>The sheer joy of creating a "living thing" by simply... writing a code on a redactor. I have always admired this and aimed at this particular freedom that technology gives us.</p>
+									<p>The sheer joy of creating a "living thing" by simply... writing code in an editor. I have always admired this and aimed at this particular freedom that technology gives us.</p>
 								</div>
 							</div>
 						</div>
@@ -291,7 +282,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 				</div>
 			</section>
 
-			<div id="colorlib-counter" class="colorlib-counters" style="background-image: url(images/cover_bg_1.jpg);" data-stellar-background-ratio="0.5">
+			<div id="colorlib-counter" class="colorlib-counters" style="background-image: url(images/cover_bg_1.jpg);">
 				<div class="overlay"></div>
 				<div class="colorlib-narrow-content">
 					<div class="row">
@@ -299,14 +290,14 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 					<div class="row">
 						<div class="col-md-3 text-center animate-box">
 							<span class="colorlib-counter js-counter" data-from="0" data-to="783" data-speed="5000" data-refresh-interval="50"></span>
-							<span class="colorlib-counter-label">Cups of black tee</span>
+							<span class="colorlib-counter-label">Cups of black tea</span>
 						</div>
 						<div class="col-md-3 text-center animate-box">
 							<span class="colorlib-counter js-counter" data-from="0" data-to="7" data-speed="5000" data-refresh-interval="50"></span>
 							<span class="colorlib-counter-label">Companies worked for</span>
 						</div>
 						<div class="col-md-3 text-center animate-box">
-							<span class="colorlib-counter js-counter" data-from="0" data-to="12" data-speed="5000" data-refresh-interval="50"></span>
+							<span class="colorlib-counter js-counter" data-from="0" data-to="17" data-speed="5000" data-refresh-interval="50"></span>
 							<span class="colorlib-counter-label">Years of experience</span>
 						</div>
 						<div class="col-md-3 text-center animate-box">
@@ -317,7 +308,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 				</div>
 			</div>
 
-			<section class="colorlib-skills" data-section="skills">
+			<section class="colorlib-skills" data-section="skills" id="skills">
 				<div class="colorlib-narrow-content">
 					<div class="row">
 						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
@@ -400,7 +391,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 				</div>
 			</section>
 
-			<section class="colorlib-education" data-section="education">
+			<section class="colorlib-education" data-section="education" id="education">
 				<div class="colorlib-narrow-content">
 					<div class="row">
 						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
@@ -449,7 +440,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 														  <li>Fantasy books</li>
 													  </ul>
 
-                            I developed my personality and ethics there and then and I am truly grateful for those years.
+                            <p>I developed my personality and ethics there and then and I am truly grateful for those years.</p>
 									        </div>
 									    </div>
 									</div>
@@ -474,7 +465,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
                             </p>
                             <p>
                               I will continue taking courses, both online and in a group environment because we have always something to learn.
-                              And the moment you start thinking you know everything is the moment you know nothing (you know nothing, John Snow :D ).
+                              And the moment you start thinking you know everything is the moment you know nothing (you know nothing, Jon Snow :D ).
                             </p>
 									        </div>
 									    </div>
@@ -496,10 +487,10 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
                               Usually, people present new and trendy stuff at a conference, share their experience, or simply give you a heads up on a new and crafty way of doing things. But they also inspire you to do as they've done.
                             </p>
                             <p>
-                              I particularly like attending conferences like <a href="https://events.linuxfoundation.org/">KubeCon</a> or <a href="https://promcon.io/">PromCon</a> in which you can meet and have a piece of the minds of the top people in the field.
+                              I particularly like attending conferences like <a href="https://events.linuxfoundation.org/" target="_blank" rel="noopener">KubeCon</a> or <a href="https://promcon.io/" target="_blank" rel="noopener">PromCon</a> in which you can meet and have a piece of the minds of the top people in the field.
                             </p>
                             <p>
-                              But also, I like attending non-technical and purely science conferences like those <a href="https://ratio.bg/events/" target="_blank">Ratio</a> and other non-government organizations are organising in Sofia.
+                              But also, I like attending non-technical and purely science conferences like those <a href="https://ratio.bg/events/" target="_blank" rel="noopener">Ratio</a> and other non-government organizations are organising in Sofia.
                             </p>
 									        </div>
 									    </div>
@@ -511,7 +502,7 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 				</div>
 			</section>
 
-			<section class="colorlib-experience" data-section="experience">
+			<section class="colorlib-experience" data-section="experience" id="experience">
 				<div class="colorlib-narrow-content">
 					<div class="row">
 						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
@@ -526,11 +517,11 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 					            <div class="timeline-entry-inner">
 
 					               <div class="timeline-icon color-1">
-					                  <i class="icon-pen2"></i>
+					                  <i class="icon-pen2" aria-hidden="true"></i>
 					               </div>
 
 					               <div class="timeline-label">
-					                  <h2><a href="#">DevOps/SRE Engineer</a> <span>2016-onward</span></h2>
+					                  <h2><strong>DevOps/SRE Engineer</strong> <span>2016-onward</span></h2>
                             <p>Everything from CI/CD to automating cloud infrastructure setup and high availability. My preferred stack is AWS/GCloud and technologies like Kubernetes, Terraform, the ELK stack, Prometheus, and everything CNCF.</p>
                             <p>I truly believe in the infrastructure-as-a-code way and believe that automating mundane stuff holds the true art of our profession.</p>
                             <p>I have done a great deal with tools like Puppet and Ansible, but like to focus on more "new-wave" state-of-the-art solutions like Kubernetes.</p>
@@ -542,10 +533,10 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 					         <article class="timeline-entry animate-box" data-animate-effect="fadeInRight">
 					            <div class="timeline-entry-inner">
 					               <div class="timeline-icon color-2">
-					                  <i class="icon-pen2"></i>
+					                  <i class="icon-pen2" aria-hidden="true"></i>
 					               </div>
 					               <div class="timeline-label">
-					               	<h2><a href="#">Cloud Infrastructure Engineer</a> <span>2014-2016</span></h2>
+					               	<h2><strong>Cloud Infrastructure Engineer</strong> <span>2014-2016</span></h2>
 					                <p>
                             Working on a services-oriented company, I was developing proficiency in cloud infrastructure management and migration to the cloud.
                             Primarily on Microsoft Azure, I was trying out best practices in the CI/CD approach with newly developed and innovative cloud-based tools.
@@ -561,10 +552,10 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 					         <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
 					            <div class="timeline-entry-inner">
 					               <div class="timeline-icon color-3">
-					                  <i class="icon-pen2"></i>
+					                  <i class="icon-pen2" aria-hidden="true"></i>
 					               </div>
 					               <div class="timeline-label">
-					               	<h2><a href="#">DBA</a> <span>2012-2014</span></h2>
+					               	<h2><strong>DBA</strong> <span>2012-2014</span></h2>
 					                <p>
                             An exciting endeavor into my passion for data and databases.
                             One of my most favorite topics from University proved out to be a very good profession as well.
@@ -582,10 +573,10 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 					         <article class="timeline-entry animate-box" data-animate-effect="fadeInTop">
 					            <div class="timeline-entry-inner">
 					               <div class="timeline-icon color-4">
-					                  <i class="icon-pen2"></i>
+					                  <i class="icon-pen2" aria-hidden="true"></i>
 					               </div>
 					               <div class="timeline-label">
-					               	<h2><a href="#">Infrastructure and Integrations Engineer</a> <span>2010-2012</span></h2>
+					               	<h2><strong>Infrastructure and Integrations Engineer</strong> <span>2010-2012</span></h2>
 					                <p>
                             A straight-out-of-university experience with actual physical servers, wiring, complex data machines, and... projects that generate revenue.
                             Funny enough, those things were in the depths of the theoretical for me up to this point.
@@ -600,10 +591,10 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 					         <article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
 					            <div class="timeline-entry-inner">
 					               <div class="timeline-icon color-5">
-					                  <i class="icon-pen2"></i>
+					                  <i class="icon-pen2" aria-hidden="true"></i>
 					               </div>
 					               <div class="timeline-label">
-					               	<h2><a href="#">Web hosting technical support</a> <span>2009-2010</span></h2>
+					               	<h2><strong>Web hosting technical support</strong> <span>2009-2010</span></h2>
 					                <p>
                             A "half of the infrastructure is down on my first night shift alone" experience for me.
                           </p>
@@ -630,170 +621,53 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 				</div>
 			</section>
 
-      <!--
-			<section class="colorlib-work" data-section="work">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">My Work</span>
-							<h2 class="colorlib-heading animate-box">Recent Work</h2>
-						</div>
-					</div>
-					<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-						<div class="col-md-12">
-							<p class="work-menu"><span><a href="#" class="active">Graphic Design</a></span> <span><a href="#">Web Design</a></span> <span><a href="#">Software</a></span> <span><a href="#">Apps</a></span></p>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="project" style="background-image: url(images/img-1.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="work.html">Work 01</a></h3>
-										<span>Website</span>
-										<p class="icon">
-											<span><a href="#"><i class="icon-share3"></i></a></span>
-											<span><a href="#"><i class="icon-eye"></i> 100</a></span>
-											<span><a href="#"><i class="icon-heart"></i> 49</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="project" style="background-image: url(images/img-2.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="work.html">Work 02</a></h3>
-										<span>Animation</span>
-										<p class="icon">
-											<span><a href="#"><i class="icon-share3"></i></a></span>
-											<span><a href="#"><i class="icon-eye"></i> 100</a></span>
-											<span><a href="#"><i class="icon-heart"></i> 49</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInTop">
-							<div class="project" style="background-image: url(images/img-3.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="work.html">Work 03</a></h3>
-										<span>Illustration</span>
-										<p class="icon">
-											<span><a href="#"><i class="icon-share3"></i></a></span>
-											<span><a href="#"><i class="icon-eye"></i> 100</a></span>
-											<span><a href="#"><i class="icon-heart"></i> 49</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInBottom">
-							<div class="project" style="background-image: url(images/img-4.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="work.html">Work 04</a></h3>
-										<span>Application</span>
-										<p class="icon">
-											<span><a href="#"><i class="icon-share3"></i></a></span>
-											<span><a href="#"><i class="icon-eye"></i> 100</a></span>
-											<span><a href="#"><i class="icon-heart"></i> 49</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="project" style="background-image: url(images/img-5.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="work.html">Work 05</a></h3>
-										<span>Graphic, Logo</span>
-										<p class="icon">
-											<span><a href="#"><i class="icon-share3"></i></a></span>
-											<span><a href="#"><i class="icon-eye"></i> 100</a></span>
-											<span><a href="#"><i class="icon-heart"></i> 49</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="project" style="background-image: url(images/img-6.jpg);">
-								<div class="desc">
-									<div class="con">
-										<h3><a href="work.html">Work 06</a></h3>
-										<span>Web Design</span>
-										<p class="icon">
-											<span><a href="#"><i class="icon-share3"></i></a></span>
-											<span><a href="#"><i class="icon-eye"></i> 100</a></span>
-											<span><a href="#"><i class="icon-heart"></i> 49</a></span>
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-12 animate-box">
-							<p><a href="https://www.youtube.com/channel/UC-mdJTpGmyMJ71sKzPZz2AQ" class="btn btn-primary btn-lg btn-load-more">Load more from YouTube<i class="icon-reload"></i></a></p>
-						</div>
-					</div>
-				</div>
-			</section>
-      -->
 
-			<section class="colorlib-blog" data-section="blog">
+			<section class="colorlib-blog" data-section="blog" id="blog">
 				<div class="colorlib-narrow-content">
 					<div class="row">
 						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Read</span>
+							<span class="heading-meta">Watch</span>
 							<h2 class="colorlib-heading">Recent Vlog</h2>
 						</div>
 					</div>
 					<div class="row">
 						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
 							<div class="blog-entry">
-								<a href="https://youtu.be/CIVAkswwR7c" class="blog-img"><img src="images/blog-1.jpg" class="img-responsive" alt="SC2 video"></a>
-								<div class="desc">
-									<span><small>Sep 26, 2021 </small> | <small>StarCraft2: Playing like a true 'toss with guidance by Artanis </small>
-									<h3><a href=""></a></h3>
-									<p></p>
+								<a href="https://youtu.be/CIVAkswwR7c" class="blog-img" target="_blank" rel="noopener"><img src="images/blog-1.jpg" class="img-responsive" alt="StarCraft 2 gameplay" loading="lazy" width="320" height="180"></a>
+									<div class="desc">
+										<span><small><time datetime="2021-09-26">Sep 26, 2021</time></small></span>
+										<h3><a href="https://youtu.be/CIVAkswwR7c" target="_blank" rel="noopener">StarCraft2: Playing like a true 'toss with guidance by Artanis</a></h3>
 								</div>
 							</div>
 						</div>
 						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInRight">
 							<div class="blog-entry">
-								<a href="https://youtu.be/_J0_Ui-3rAM" class="blog-img"><img src="images/blog-2.jpg" class="img-responsive" alt="Awsome ski trip!"></a>
-								<div class="desc">
-									<span><small>Mar 9, 2020 </small> | <small> Awesome ski trip to Dolomiti </small>
-									<h3><a href=""></a></h3>
-									<p></p>
+								<a href="https://youtu.be/_J0_Ui-3rAM" class="blog-img" target="_blank" rel="noopener"><img src="images/blog-2.webp" class="img-responsive" alt="Skiing in the Dolomites" loading="lazy" width="320" height="180"></a>
+									<div class="desc">
+										<span><small><time datetime="2020-03-09">Mar 9, 2020</time></small></span>
+										<h3><a href="https://youtu.be/_J0_Ui-3rAM" target="_blank" rel="noopener">Awesome ski trip to Dolomiti</a></h3>
 								</div>
 							</div>
 						</div>
 						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
 							<div class="blog-entry">
-								<a href="https://youtu.be/llYC8GkKzlY" class="blog-img"><img src="images/blog-3.jpg" class="img-responsive" alt="Goodbye Accedia!"></a>
-								<div class="desc">
-									<span><small>Aug 12, 2016 </small> | <small> Goodbye Accedia! </small>
-									<h3><a href=""></a></h3>
-									<p></p>
+								<a href="https://youtu.be/llYC8GkKzlY" class="blog-img" target="_blank" rel="noopener"><img src="images/blog-3.jpg" class="img-responsive" alt="Goodbye Accedia video" loading="lazy" width="320" height="180"></a>
+									<div class="desc">
+										<span><small><time datetime="2016-08-12">Aug 12, 2016</time></small></span>
+										<h3><a href="https://youtu.be/llYC8GkKzlY" target="_blank" rel="noopener">Goodbye Accedia!</a></h3>
 								</div>
 							</div>
 						</div>
 					</div>
 					<div class="row">
 						<div class="col-md-12 animate-box">
-							<p><a href="https://www.youtube.com/channel/UC-mdJTpGmyMJ71sKzPZz2AQ" class="btn btn-primary btn-lg btn-load-more">Load more YouTube <i class="icon-reload"></i></a></p>
+							<p><a href="https://www.youtube.com/channel/UC-mdJTpGmyMJ71sKzPZz2AQ" target="_blank" rel="noopener" class="btn btn-primary btn-lg btn-load-more">More on YouTube <i class="icon-reload" aria-hidden="true"></i></a></p>
 						</div>
 					</div>
 				</div>
 			</section>
 
-			<section class="colorlib-contact" data-section="contact">
+			<section class="colorlib-contact" data-section="contact" id="contact">
 				<div class="colorlib-narrow-content">
 					<div class="row">
 						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
@@ -805,12 +679,13 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 						<div class="col-md-5">
 							<div class="colorlib-feature colorlib-feature-sm animate-box" data-animate-effect="fadeInLeft">
 								<div class="colorlib-icon">
-									<i class="icon-globe-outline"></i>
+									<i class="icon-globe-outline" aria-hidden="true"></i>
 								</div>
 								<div class="colorlib-text">
-									<p><a href="#">me@misho.dev</a></p>
+									<p><a href="mailto:me@misho.dev">me@misho.dev</a></p>
 								</div>
 							</div>
+						</div>
 					</div>
 				</div>
 			</section>
@@ -829,8 +704,6 @@ Copyright &copy;<script>document.write(new Date().getFullYear());</script> All r
 	<script src="js/jquery.waypoints.min.js"></script>
 	<!-- Flexslider -->
 	<script src="js/jquery.flexslider-min.js"></script>
-	<!-- Owl carousel -->
-	<script src="js/owl.carousel.min.js"></script>
 	<!-- Counters -->
 	<script src="js/jquery.countTo.js"></script>
 
