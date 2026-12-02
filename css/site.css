@@ -177,12 +177,15 @@ time,
 
 .header-inner {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 16px;
-  height: 60px;
+  gap: 0 16px;
+  min-height: 60px;
 }
 
 .logo {
+  padding-block: 18px;
+  line-height: 24px;
   color: var(--accent);
   font-weight: 500;
   text-decoration: none;
@@ -214,7 +217,8 @@ time,
 
 .nav-toggle,
 .theme-toggle {
-  display: inline-grid;
+  /* hidden until js/site.js is ready – see below */
+  display: none;
   place-items: center;
   width: 36px;
   height: 36px;
@@ -231,32 +235,54 @@ time,
   border-color: var(--border-strong);
 }
 
-.nav-toggle {
-  display: none;
+/*
+ * The menu and theme buttons only work with js/site.js, which adds
+ * .nav-ready / .theme-ready to <html> once their handlers are installed.
+ * Without it the buttons stay hidden and the nav links stay visible.
+ */
+.theme-ready .theme-toggle {
+  display: inline-grid;
 }
 
 @media (width <= 760px) {
-  .nav-toggle {
-    display: inline-grid;
+  /* No JS: links wrap onto their own row under the logo */
+  .site-header nav {
+    order: 3;
+    flex-basis: 100%;
   }
 
   .nav-links {
+    flex-wrap: wrap;
+    padding-bottom: 8px;
+  }
+
+  /* JS ready: collapse the links behind the menu button */
+  .nav-ready .site-header nav {
+    order: 0;
+    flex-basis: auto;
+  }
+
+  .nav-ready .nav-toggle {
+    display: inline-grid;
+  }
+
+  .nav-ready .nav-links {
     display: none;
     position: absolute;
     top: 60px;
     left: 0;
     right: 0;
-    flex-direction: column;
+    flex-flow: column nowrap;
     padding: 8px 16px 16px;
     background: var(--bg);
     border-bottom: 1px solid var(--border);
   }
 
-  .nav-links.open {
+  .nav-ready .nav-links.open {
     display: flex;
   }
 
-  .nav-links a {
+  .nav-ready .nav-links a {
     padding: 10px 8px;
     font-size: 16px;
   }

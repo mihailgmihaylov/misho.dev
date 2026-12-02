@@ -31,6 +31,7 @@
 			labelThemeButton();
 		});
 		systemLight.addEventListener('change', labelThemeButton);
+		root.classList.add('theme-ready');
 	}
 
 	// ----- Mobile menu -----
@@ -57,7 +58,8 @@
 				closeMenu();
 				navToggle.focus();
 			}
-		});
+		});	// Collapse the links only now that the menu button works (see css/site.css)
+		root.classList.add('nav-ready');
 	}
 
 	// ----- Highlight the nav link of the section in view -----
