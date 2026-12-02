@@ -238,7 +238,7 @@ figure {
 
 #colorlib-hero {
   min-height: 500px;
-  background: #fff url(../images/loader.gif) no-repeat center center;
+  background: #fff;
   width: 100%;
   float: left;
   margin-bottom: 10em;
@@ -1433,3 +1433,77 @@ body.offcanvas {
 
 .js .animate-box {
   opacity: 0; }
+
+/* ---------------------------------------------------------------------------
+   Site fixes (2026)
+   ------------------------------------------------------------------------ */
+
+/* Sidebar name is a <p> now (one <h1> per page); keep the old heading look */
+#colorlib-aside #colorlib-logo {
+  font-family: "Playfair Display", Georgia, serif;
+  line-height: 1.1;
+  margin-top: 20px; }
+
+/* Hero: darken every slide so white text is readable on any photo */
+#colorlib-hero .flexslider .slides li .overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.65) 0%, rgba(0, 0, 0, 0.35) 55%, rgba(0, 0, 0, 0.1) 100%); }
+  @media screen and (max-width: 768px) {
+    #colorlib-hero .flexslider .slides li .overlay {
+      background: rgba(0, 0, 0, 0.5); } }
+
+#colorlib-hero .flexslider .slider-text > .slider-text-inner .slide-title {
+  margin: 0 0 20px;
+  padding: 0;
+  color: #fff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 60px;
+  line-height: 1.3;
+  font-weight: 700; }
+  @media screen and (max-width: 768px) {
+    #colorlib-hero .flexslider .slider-text > .slider-text-inner .slide-title {
+      font-size: 32px; } }
+
+#colorlib-hero .flexslider .slider-text > .slider-text-inner .slide-sub {
+  margin: 0 0 30px;
+  color: #fff;
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 400; }
+
+#colorlib-hero .flexslider .slider-text > .slider-text-inner .slide-title a,
+#colorlib-hero .flexslider .slider-text > .slider-text-inner .slide-sub a {
+  color: #fff;
+  border-bottom: 2px solid #2c98f0; }
+  #colorlib-hero .flexslider .slider-text > .slider-text-inner .slide-title a:hover,
+  #colorlib-hero .flexslider .slider-text > .slider-text-inner .slide-sub a:hover {
+    color: #8cc8ff; }
+
+#colorlib-hero .flexslider .slider-text > .slider-text-inner .btn.btn-learn,
+#colorlib-hero .flexslider .slider-text > .slider-text-inner .btn.btn-learn:hover {
+  color: #fff;
+  border-color: #fff; }
+
+/* Visible keyboard focus */
+a:focus-visible, .btn:focus-visible {
+  outline: 2px solid #2c98f0;
+  outline-offset: 2px; }
+
+/* Respect reduced-motion: show content immediately, no fades */
+@media (prefers-reduced-motion: reduce) {
+  .js .animate-box,
+  #colorlib-hero .flexslider .slider-text {
+    opacity: 1 !important; }
+  .animated {
+    -webkit-animation: none !important;
+    animation: none !important; }
+  html {
+    scroll-behavior: auto; } }
+
+/* Slider dots: light so they show on the darkened hero */
+#colorlib-hero .flexslider .flex-control-nav li a {
+  background: rgba(255, 255, 255, 0.6); }
