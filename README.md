@@ -5,8 +5,8 @@ Personal site of Mihail Mihaylov, served by GitHub Pages at <https://misho.dev>.
 Plain static HTML, no build step. `.github/workflows/pages.yml` publishes the site files to GitHub Pages on every push to `master`.
 
 - `index.html` – the whole site
-- `css/style.css` – theme styles (based on a Colorlib template, CC BY 3.0 – keep the footer credit)
-- `js/main.js` – navigation, slider and scroll animations
+- `css/site.css` – the "observability dark" theme (light mode follows the system or the toggle); plain CSS, no framework
+- `js/site.js` – theme toggle, mobile menu and active-section highlight; the page works without it
 - `files/MihailMihaylov.pdf` – CV linked from the hero
 
 Preview locally:
@@ -19,7 +19,7 @@ python3 -m http.server 8000
 
 Every pull request runs the **Checks** workflow (`.github/workflows/checks.yml`):
 
-- `npm run lint` – [html-validate](https://html-validate.org) (incl. accessibility rules), [Stylelint](https://stylelint.io) and [ESLint](https://eslint.org) on the site's own files
+- `npm run lint` – [html-validate](https://html-validate.org) (incl. accessibility rules), [Stylelint](https://stylelint.io) (standard config) and [ESLint](https://eslint.org) on the site's own files
 - `npm audit` on the lint tooling
 - [lychee](https://lychee.cli.rs) – broken local assets on every PR; external links weekly (or via "Run workflow")
 
