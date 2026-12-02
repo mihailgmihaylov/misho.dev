@@ -872,7 +872,7 @@ h3 {
 }
 
 /* Blinking terminal caret for typed text */
-.caret::after {
+.motion .caret::after {
   content: "";
   display: inline-block;
   width: 0.55em;
