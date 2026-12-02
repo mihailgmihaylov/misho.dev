@@ -2,7 +2,7 @@
 
 Personal site of Mihail Mihaylov, served by GitHub Pages at <https://misho.dev>.
 
-Plain static HTML, no build step (`.nojekyll` turns Jekyll off).
+Plain static HTML, no build step. `.github/workflows/pages.yml` publishes the site files to GitHub Pages on every push to `master`.
 
 - `index.html` – the whole site
 - `css/style.css` – theme styles (based on a Colorlib template, CC BY 3.0 – keep the footer credit)
