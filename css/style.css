@@ -114,6 +114,9 @@ figure {
     font-size: 12px;
     text-transform: uppercase; }
   #colorlib-aside #colorlib-logo {
+    font-family: "Playfair Display", Georgia, serif;
+    line-height: 1.1;
+    margin-top: 20px;
     text-align: right;
     font-weight: 700;
     font-size: 22px;
@@ -270,7 +273,7 @@ figure {
         display: block;
         margin-bottom: 10px; }
         #colorlib-hero .flexslider .flex-control-nav li a {
-          background: rgba(0, 0, 0, 0.5);
+          background: rgba(255, 255, 255, 0.6);
           -webkit-box-shadow: none;
           box-shadow: none;
           width: 12px;
@@ -519,13 +522,6 @@ body.offcanvas {
 .timeline-centered:after {
   clear: both; }
 
-.timeline-centered:before, .timeline-centered:after {
-  content: " ";
-  display: table; }
-
-.timeline-centered:after {
-  clear: both; }
-
 .timeline-centered:before {
   content: '';
   position: absolute;
@@ -615,12 +611,12 @@ body.offcanvas {
   -webkit-opacity: .4;
   -moz-opacity: .4;
   opacity: .4;
-  -ms-filter: alpha(opacity=40);
-  filter: alpha(opacity=40);
   font-size: 16px; }
 
 .services {
-  margin-bottom: 30px;
+  margin-bottom: 80px;
+  position: relative;
+  z-index: 0;
   padding: 1.5em;
   -webkit-box-shadow: 0px 0px 56px -8px rgba(0, 0, 0, 0.17);
   -moz-box-shadow: 0px 0px 56px -8px rgba(0, 0, 0, 0.17);
@@ -654,11 +650,6 @@ body.offcanvas {
     border-bottom: 2px solid #2fa499; }
   .services.color-6 {
     border-bottom: 2px solid #4054b2; }
-
-.services {
-  margin-bottom: 80px;
-  position: relative;
-  z-index: 0; }
   @media screen and (max-width: 768px) {
     .services {
       margin-bottom: 4em; } }
@@ -893,7 +884,7 @@ body.offcanvas {
   .blog-entry .desc h3 {
     font-size: 16px;
     margin-bottom: 25px;
-    line-height: auto;
+    line-height: normal;
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -982,12 +973,7 @@ body.offcanvas {
       font-weight: 500;
       text-transform: uppercase;
       letter-spacing: 1px;
-      -webkit-transition: -webkit-transform 0.3s, opacity 0.3s;
-      -webkit-transition: opacity 0.3s, -webkit-transform 0.3s;
-      transition: opacity 0.3s, -webkit-transform 0.3s;
-      -o-transition: transform 0.3s, opacity 0.3s;
       transition: transform 0.3s, opacity 0.3s;
-      transition: transform 0.3s, opacity 0.3s, -webkit-transform 0.3s;
       -webkit-transform: translate3d(0, -15px, 0);
       transform: translate3d(0, -15px, 0);
       margin-bottom: 15px; }
@@ -997,12 +983,7 @@ body.offcanvas {
       display: block;
       color: rgba(255, 255, 255, 0.7);
       font-size: 13px;
-      -webkit-transition: -webkit-transform 0.3s, opacity 0.3s;
-      -webkit-transition: opacity 0.3s, -webkit-transform 0.3s;
-      transition: opacity 0.3s, -webkit-transform 0.3s;
-      -o-transition: transform 0.3s, opacity 0.3s;
       transition: transform 0.3s, opacity 0.3s;
-      transition: transform 0.3s, opacity 0.3s, -webkit-transform 0.3s;
       -webkit-transform: translate3d(0, 15px, 0);
       transform: translate3d(0, 15px, 0); }
       .project .desc span a {
@@ -1012,7 +993,7 @@ body.offcanvas {
         opacity: 1;
         background: rgba(0, 0, 0, 0.4); }
         .project .desc h3 {
-          font-style: 28px;
+          font-size: 28px;
           -webkit-transform: translate3d(0, 0, 0);
           transform: translate3d(0, 0, 0);
           color: #000; }
@@ -1093,18 +1074,12 @@ body.offcanvas {
     padding: 0;
     margin: 0;
     list-style: none;
-    display: -moz-inline-stack;
-    display: inline-block;
-    zoom: 1;
-    *display: inline; }
+    display: inline-block; }
     .colorlib-social li a {
       font-size: 22px;
       color: #000;
       padding: 10px;
-      display: -moz-inline-stack;
       display: inline-block;
-      zoom: 1;
-      *display: inline;
       -webkit-border-radius: 7px;
       -moz-border-radius: 7px;
       -ms-border-radius: 7px;
@@ -1137,7 +1112,6 @@ body.offcanvas {
     .pagination li a {
       color: #000;
       background: transparent;
-      color: #000;
       margin: 2px;
       -webkit-border-radius: 0;
       -moz-border-radius: 0;
@@ -1282,7 +1256,6 @@ body.offcanvas {
   appearance: none;
   -webkit-box-shadow: none;
   box-shadow: none;
-  background: transparent;
   border: transparent;
   background: #f2f3f7;
   height: 54px;
@@ -1306,8 +1279,18 @@ body.offcanvas {
   height: 130px; }
 
 .colorlib-nav-toggle {
+  position: fixed;
+  left: -5px;
+  top: 0px;
+  z-index: 9999;
   cursor: pointer;
-  text-decoration: none; }
+  text-decoration: none;
+  opacity: 1;
+  visibility: hidden;
+  padding: 20px;
+  -webkit-transition: 0.5s;
+  -o-transition: 0.5s;
+  transition: 0.5s; }
   .colorlib-nav-toggle.active i::before, .colorlib-nav-toggle.active i::after {
     background: #000; }
   .colorlib-nav-toggle.dark.active i::before, .colorlib-nav-toggle.dark.active i::after {
@@ -1317,14 +1300,11 @@ body.offcanvas {
     border-bottom: none !important; }
   .colorlib-nav-toggle i {
     position: relative;
-    display: -moz-inline-stack;
     display: inline-block;
-    zoom: 1;
-    *display: inline;
     width: 30px;
     height: 2px;
     color: #000;
-    font: bold 14px/.4 Helvetica;
+    font: bold 14px/.4 Helvetica, Arial, sans-serif;
     text-transform: uppercase;
     text-indent: -55px;
     background: #000;
@@ -1385,18 +1365,6 @@ body.offcanvas {
   -o-transform: rotateZ(-45deg);
   transform: rotateZ(-45deg); }
 
-.colorlib-nav-toggle {
-  position: fixed;
-  left: -5px;
-  top: 0px;
-  z-index: 9999;
-  cursor: pointer;
-  opacity: 1;
-  visibility: hidden;
-  padding: 20px;
-  -webkit-transition: 0.5s;
-  -o-transition: 0.5s;
-  transition: 0.5s; }
   @media screen and (max-width: 768px) {
     .colorlib-nav-toggle {
       opacity: 1;
@@ -1437,12 +1405,6 @@ body.offcanvas {
 /* ---------------------------------------------------------------------------
    Site fixes (2026)
    ------------------------------------------------------------------------ */
-
-/* Sidebar name is a <p> now (one <h1> per page); keep the old heading look */
-#colorlib-aside #colorlib-logo {
-  font-family: "Playfair Display", Georgia, serif;
-  line-height: 1.1;
-  margin-top: 20px; }
 
 /* Hero: darken every slide so white text is readable on any photo */
 #colorlib-hero .flexslider .slides li .overlay {
@@ -1489,8 +1451,9 @@ body.offcanvas {
   border-color: #fff; }
 
 /* Visible keyboard focus */
+/* !important: the template sets outline:none on many focus states */
 a:focus-visible, .btn:focus-visible {
-  outline: 2px solid #2c98f0;
+  outline: 2px solid #2c98f0 !important;
   outline-offset: 2px; }
 
 /* Respect reduced-motion: show content immediately, no fades */
@@ -1503,7 +1466,3 @@ a:focus-visible, .btn:focus-visible {
     animation: none !important; }
   html {
     scroll-behavior: auto; } }
-
-/* Slider dots: light so they show on the darkened hero */
-#colorlib-hero .flexslider .flex-control-nav li a {
-  background: rgba(255, 255, 255, 0.6); }
