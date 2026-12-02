@@ -68,7 +68,7 @@
 			byId[link.getAttribute('href').slice(1)] = link;
 		});
 
-		var observer = new IntersectionObserver(function (entries) {
+		function highlightSection(entries) {
 			entries.forEach(function (entry) {
 				if (!entry.isIntersecting) {
 					return;
@@ -81,11 +81,24 @@
 					active.setAttribute('aria-current', 'true');
 				}
 			});
-		}, { rootMargin: '-45% 0px -50% 0px' });
+		}
 
-		document.querySelectorAll('main section[id]').forEach(function (section) {
-			observer.observe(section);
-		});
+		var observer;
+		function observeSections() {
+			if (observer) {
+				observer.disconnect();
+			}
+			var height = root.clientHeight;
+			observer = new IntersectionObserver(highlightSection, {
+				rootMargin: (-height * 0.45) + 'px 0px ' + (-height * 0.5) + 'px 0px'
+			});
+			document.querySelectorAll('main section[id]').forEach(function (section) {
+				observer.observe(section);
+			});
+		}
+
+		observeSections();
+		window.addEventListener('resize', observeSections);
 	}
 
 	// ----- Footer year -----
